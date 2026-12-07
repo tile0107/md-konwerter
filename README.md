@@ -1,1 +1,1 @@
-rzeglądarkowy konwerter dokumentów biurowych do czystego formatu **Markdown (`.md`)** z funkcją scalania wielu plików w jeden dokument oraz paczkowania wyników do `.zip`. Działa bez backendu i bez wysyłania plików na zewnętrzne serwery.
+Przeglądarkowy konwerter dokumentów biurowych do czystego formatu **Markdown (`.md`)** z funkcją scalania wielu plików w jeden dokument oraz paczkowania wyników do `.zip`. Działa bez backendu i bez wysyłania plików na zewnętrzne serwery.
